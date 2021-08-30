@@ -55,4 +55,7 @@ Given that the random forest model wasn’t perfect, I also tested an XG Boostin
 
 ![](https://github.com/The1stMartian/NYCDSA_MachineLearningProject/blob/master/pix/Picture8.png)
 
-In the end, the Lasso model's predictor importance function demonstrated that the strongest predictors are exactly what one would expect – overall house quality, size, and the neighborhood.
+In the end, the Lasso model's predictor importance function demonstrated that the strongest predictors are exactly what one would expect – overall house quality, size, and the neighborhood. These predictors allow for a prediction with a typical 8% error which is a pretty close approximation of the final price. 
+
+![](https://github.com/The1stMartian/NYCDSA_MachineLearningProject/blob/master/pix/FeatureImp.png)
+
