@@ -1,7 +1,7 @@
 # NYC Data Science Academy Machine Learning Project
-# House Sale Value Modeling
+House Sale Value Modeling
 
-![](https://github.com/The1stMartian/NYCDSA_MachineLearningProject/tree/master/pix/house.png)
+![](https://github.com/The1stMartian/NYCDSA_MachineLearningProject/blob/master/pix/house.png)
 
 For our machine learning project, we were tasked with predicting the sale price of homes based on the Ames Housing dataset. The data set catalogues the major characteristics of 1460 houses that were sold in Ames, Iowa during an undisclosed time period.
 
