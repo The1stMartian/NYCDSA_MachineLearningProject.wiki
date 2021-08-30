@@ -1,5 +1,5 @@
 # NYC Data Science Academy Machine Learning Project
-## House Sale Value Modeling
+# House Sale Value Modeling
 
 ![](https://github.com/The1stMartian/NYCDSA_MachineLearningProject/tree/master/pix/house.png)
 
